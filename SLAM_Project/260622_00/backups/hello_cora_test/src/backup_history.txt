@@ -1,0 +1,33 @@
+﻿SLAM Vitis Source Backup History
+Generated: 2026-06-23 14:20 KST
+
+Project source file:
+D:\SLAM\SLAM_Project\260622_00\vitis_ws\ws_0\hello_cora_test\src\helloworld.c
+
+Backup directory:
+D:\SLAM\SLAM_Project\260622_00\backups\hello_cora_test\src
+
+Why two backup files exist:
+- helloworld_1ir_backup_20260623_140751.c was created before the first source replacement attempt.
+- helloworld_1ir_backup_20260623_141134.c was created before the verified final replacement.
+- Both backup files have the same SHA256 hash, so they are duplicate snapshots of the original 1-IR helloworld.c.
+- The final active helloworld.c is the 3-IR moving heat-source detection version.
+
+Backup files moved out of the Vitis project src directory on 2026-06-23.
+This keeps Vitis from treating backup .c files as application source files.
+
+Backup SHA256:
+D:\SLAM\SLAM_Project\260622_00\backups\hello_cora_test\src\helloworld_1ir_backup_20260623_140751.c
+3FE4792501F3E633CCDCABD7049F76FC83D00B39F1598FD6680CE39AA9912FBE
+
+D:\SLAM\SLAM_Project\260622_00\backups\hello_cora_test\src\helloworld_1ir_backup_20260623_141134.c
+3FE4792501F3E633CCDCABD7049F76FC83D00B39F1598FD6680CE39AA9912FBE
+
+Final active source SHA256:
+D:\SLAM\SLAM_Project\260622_00\vitis_ws\ws_0\hello_cora_test\src\helloworld.c
+672A13B232E23855C5ABFC8BCE9CF3E91FBF273D35338474F33249FA6C3275F7
+
+Git/GitHub note:
+The Git repository currently connected to https://github.com/wally900809/SLAM.git is C:\Users\gimun\Documents\SLAM.
+The Vitis project edited here is under D:\SLAM\SLAM_Project\260622_00, which is outside that Git repository.
+Therefore these Vitis source changes are not tracked or pushed to GitHub until the D:\SLAM project is copied into the Git repository or Git is initialized/connected at the actual D:\SLAM project root.
